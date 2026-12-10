@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://edgarbirlew-source.github.io/sitemap.xml
+Sitemap: https://bircoinc.com/sitemap.xml
