@@ -6,7 +6,10 @@
 <title>BIRCO Business Tools — Construction &amp; Business Software | BIRCO, Inc.</title>
 <meta name="description" content="BIRCO Business Tools: C3 IQ, ProPorMit IQ, BidLogic IQ, PontiMax IQ, PontiMax Assistant IQ, KeyStrata IQ, BircoBooks IQ and SupplyNav.">
 <link rel="canonical" href="https://edgarbirlew-source.github.io/business/">
+<meta name="theme-color" content="#0e0d0b">
 <link rel="icon" href="/assets/img/inc-profile.webp" type="image/webp">
+<link rel="preload" href="/assets/fonts/zodiak-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:site_name" content="BIRCO, Inc.">
 <meta property="og:title" content="BIRCO Business Tools — Construction &amp; Business Software | BIRCO, Inc.">
 <meta property="og:description" content="BIRCO Business Tools: C3 IQ, ProPorMit IQ, BidLogic IQ, PontiMax IQ, PontiMax Assistant IQ, KeyStrata IQ, BircoBooks IQ and SupplyNav.">
@@ -30,6 +33,18 @@
    "url": "https://edgarbirlew-source.github.io/",
    "logo": "https://edgarbirlew-source.github.io/assets/img/birco-logo-512.png",
    "description": "BIRCO, Inc. makes business software, games, learning games and everyday-life apps.",
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "customer support",
+     "email": "support@bircoinc.com"
+    },
+    {
+     "@type": "ContactPoint",
+     "contactType": "marketing",
+     "email": "marketing@bircoinc.com"
+    }
+   ],
    "department": [
     {
      "@type": "Organization",
@@ -64,6 +79,23 @@
    }
   },
   {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BIRCO, Inc.",
+     "item": "https://edgarbirlew-source.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "BIRCO Business Tools",
+     "item": "https://edgarbirlew-source.github.io/business/"
+    }
+   ]
+  },
+  {
    "@type": "ItemList",
    "name": "BIRCO Business Tools products",
    "numberOfItems": 8,
@@ -79,7 +111,11 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://www.c3-iq.com/"
+      "url": "https://www.c3-iq.com/",
+      "sameAs": [
+       "https://play.google.com/store/apps/details?id=com.bircoinc.c3iq"
+      ],
+      "image": "https://edgarbirlew-source.github.io/assets/icons/c3.webp"
      }
     },
     {
@@ -93,7 +129,8 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://app.propormit.com/"
+      "url": "https://app.propormit.com/",
+      "image": "https://edgarbirlew-source.github.io/assets/icons/propormit.webp"
      }
     },
     {
@@ -107,7 +144,8 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://precon-iq-production.up.railway.app/"
+      "url": "https://precon-iq-production.up.railway.app/",
+      "image": "https://edgarbirlew-source.github.io/assets/icons/bidlogic.webp"
      }
     },
     {
@@ -116,12 +154,17 @@
      "item": {
       "@type": "SoftwareApplication",
       "name": "PontiMax IQ",
-      "description": "Project management built for construction. Track the work, the people, and the progress.",
+      "description": "Construction project management for GCs with an AI PM assistant.",
       "applicationCategory": "BusinessApplication",
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://app.pontimaxiq.com/"
+      "url": "https://app.pontimaxiq.com/",
+      "sameAs": [
+       "https://apps.apple.com/us/app/pontimax-iq/id6842493300",
+       "https://play.google.com/store/apps/details?id=com.birco.pontimaxiq"
+      ],
+      "image": "https://edgarbirlew-source.github.io/assets/icons/pontimax.webp"
      }
     },
     {
@@ -135,7 +178,8 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://play.google.com/store/apps/details?id=com.birco.pmassistantiq"
+      "url": "https://play.google.com/store/apps/details?id=com.birco.pmassistantiq",
+      "image": "https://edgarbirlew-source.github.io/assets/icons/pmassistant.webp"
      }
     },
     {
@@ -149,7 +193,8 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://keystrataiq.com/"
+      "url": "https://keystrataiq.com/",
+      "image": "https://edgarbirlew-source.github.io/assets/icons/keystrata.webp"
      }
     },
     {
@@ -163,7 +208,11 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://bircobooks.com/"
+      "url": "https://bircobooks.com/",
+      "sameAs": [
+       "https://play.google.com/store/apps/details?id=com.bircoinc.bircobooksiq"
+      ],
+      "image": "https://edgarbirlew-source.github.io/assets/icons/bircobooks.webp"
      }
     },
     {
@@ -177,7 +226,8 @@
       "publisher": {
        "@id": "https://edgarbirlew-source.github.io/#organization"
       },
-      "url": "https://supplynav-prototype-production.up.railway.app/"
+      "url": "https://supplynav-prototype-production.up.railway.app/",
+      "image": "https://edgarbirlew-source.github.io/assets/icons/supplynav.webp"
      }
     }
    ]
@@ -186,60 +236,205 @@
 }
 </script>
 <style>
-:root{--bg:#0f1419;--card:#1a2332;--ink:#f5f7fa;--muted:#9aa3b2;--accent:#3fd0c9;--line:#2a3548}
+@font-face{font-family:"Zodiak";src:url(/assets/fonts/zodiak-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/assets/fonts/satoshi-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/assets/fonts/satoshi-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/assets/fonts/satoshi-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+ --bg:#f6f2ea;--surface:#fffdf8;--surface2:#efe8da;--ink:#1b1812;--muted:#5b5344;--line:rgba(27,24,18,.12);
+ --gold:#d4a24c;--gold-strong:#7a5410;--on-gold:#1b1408;--shadow:0 1px 2px rgba(60,40,10,.06),0 8px 24px rgba(60,40,10,.08);
+ --dot-live:#1f8a4c;--dot-web:#2f6fd6;--dot-store:#7a5410;
+ --font-d:"Zodiak",Georgia,serif;--font-b:"Satoshi","Segoe UI",system-ui,sans-serif;
+ --r-sm:8px;--r-md:14px;--r-lg:22px;--wrap:1200px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{
+ --bg:#0e0d0b;--surface:#17150f;--surface2:#211d15;--ink:#f3eee4;--muted:#b8ae9b;--line:rgba(243,238,228,.1);
+ --gold-strong:#e2b768;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+ --dot-live:#43c27a;--dot-web:#6aa3ff;--dot-store:#e2b768}}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-a{color:var(--accent)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700}
-.brand img{width:36px;height:36px;border-radius:8px}
-nav{display:flex;gap:4px 14px;flex-wrap:wrap;margin-left:auto}
-nav a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:4px 0}
-nav a:hover,nav a[aria-current]{color:var(--ink)}
-nav a[aria-current]{border-bottom:2px solid var(--accent)}
-.hero{margin:24px 0 8px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:851/315;background:var(--card)}
-.hero img{display:block;width:100%;height:100%;object-fit:cover}
-.head{display:flex;align-items:center;gap:16px;margin:20px 0 8px}
-.head img{width:72px;height:72px;border-radius:14px;flex:none}
-h1{font-size:2rem;line-height:1.2;margin:0}
-h2.sec{font-size:1.35rem;margin:36px 0 12px}
-.sub{color:var(--muted);margin:4px 0 24px;font-size:1.05rem}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.card{background:var(--card);border-radius:12px;padding:20px;color:inherit;border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .15s}
-a.card{text-decoration:none}
-a.card:hover,.card:focus-within{border-color:var(--accent)}
-.card h3{margin:0 0 8px;font-size:1.2rem}
-.card p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.tag{display:inline-block;background:var(--accent);color:#0f1419;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px}
-.tag.soon{background:#2a3548;color:var(--ink)}
-.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
-.btn{display:inline-block;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-size:.9rem;font-weight:600;padding:6px 12px;border-radius:8px}
-.btn:hover{background:var(--accent);color:#0f1419}
-.div{flex-direction:row;gap:16px;align-items:flex-start}
-.div img{width:64px;height:64px;border-radius:12px;flex:none}
-.div h3{margin-top:2px}
-.note{color:var(--muted);font-size:.9rem;margin-top:28px}
-footer{border-top:1px solid var(--line);margin-top:48px;color:var(--muted);font-size:.85rem}
-footer .wrap{padding-top:20px;padding-bottom:28px}
-footer nav{margin:0 0 8px;justify-content:flex-start}
-@media (max-width:560px){nav{gap:4px 12px}nav a{font-size:.88rem}h1{font-size:1.6rem}.head img{width:56px;height:56px}nav{margin-left:0;width:100%}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font-b);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--gold-strong)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--on-gold);padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(14,13,11,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(243,238,228,.08);color:#f3eee4}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;flex:none}
+.brand img{height:40px;width:auto}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+@media (max-width:900px){.nav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:24px}}
+.nav a{color:#cfc6b4;text-decoration:none;font-size:.92rem;font-weight:500;padding:10px 12px;border-radius:8px;white-space:nowrap}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.nav a[aria-current]{color:#f0c879}
+/* hero */
+.hero{position:relative;overflow:hidden;background:#07070a;color:#f6f1e7;isolation:isolate}
+.hero-bg{position:absolute;inset:-8% 0 auto 0;height:116%;z-index:-2;will-change:transform}
+.hero-bg img{width:100%;height:100%;object-fit:cover;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.04) translateX(0)}to{transform:scale(1.12) translateX(-2%)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,7,10,.92) 0%,rgba(7,7,10,.72) 42%,rgba(7,7,10,.25) 100%),linear-gradient(0deg,rgba(7,7,10,.85),rgba(7,7,10,0) 45%)}
+.hero .wrap{position:relative;padding-top:clamp(56px,10vw,120px);padding-bottom:clamp(48px,8vw,96px)}
+.hero-logo{width:clamp(150px,18vw,210px);height:auto;margin-bottom:28px;filter:drop-shadow(0 6px 24px rgba(0,0,0,.6))}
+.eyebrow{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#f0c879;font-weight:700;margin:0 0 12px}
+.hero h1{font-family:var(--font-d);font-weight:700;font-size:clamp(2.3rem,5.6vw,4.4rem);line-height:1.04;letter-spacing:-.01em;margin:0;max-width:15ch}
+.hero .lede{font-size:clamp(1.02rem,1.6vw,1.2rem);color:#d9d1c1;max-width:52ch;margin:20px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn-gold{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--on-gold);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;min-height:48px}
+.btn-gold:hover{background:#e6b85f}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;color:#f6f1e7;border:1px solid rgba(246,241,231,.4);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;min-height:48px}
+.btn-ghost:hover{border-color:#f0c879;color:#f0c879}
+/* icon marquee */
+.marquee{background:#07070a;border-top:1px solid rgba(240,200,121,.18);overflow:hidden;padding:18px 0}
+.marquee-track{display:flex;gap:18px;width:max-content;animation:scroll 60s linear infinite}
+.marquee img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.marquee:hover .marquee-track{animation-play-state:paused}
+/* stats */
+.stats{background:var(--surface);border-bottom:1px solid var(--line)}
+.stats ul{list-style:none;margin:0 auto;padding:28px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:var(--wrap)}
+.stats li{display:flex;flex-direction:column;gap:2px;padding-left:16px;border-left:1px solid var(--line)}
+.stats li:first-child{border-left:0;padding-left:0}
+.stats b{font-family:var(--font-d);font-size:clamp(2rem,4vw,2.8rem);line-height:1;color:var(--gold-strong)}
+.stats span{color:var(--muted);font-size:.92rem}
+/* sections */
+section.block{padding:clamp(56px,8vw,96px) 0}
+section.tight{padding:clamp(40px,6vw,72px) 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-family:var(--font-d);font-weight:700;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;margin:0}
+.sec-head p{color:var(--muted);margin:6px 0 0;max-width:60ch}
+.kicker{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-strong);font-weight:700;margin:0 0 8px}
+/* featured */
+.feat{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+.ft{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#0b1a2b;color:#f4f0e8;display:flex;flex-direction:column;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.06)}
+.ft-media{position:relative;overflow:hidden;aspect-ratio:1200/630}
+.ft-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.ft:hover .ft-media img{transform:scale(1.03)}
+.ft-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ft h3{font-family:var(--font-d);font-size:1.6rem;margin:0;line-height:1.15}
+.ft p{margin:0;color:#cfd6df}
+.ft .links{margin-top:auto;padding-top:8px}
+.ft-c3{background:#050b18}
+.ft-c3 .ft-media{background:radial-gradient(120% 90% at 50% 40%,#0d1d3a 0%,#050b18 70%);display:flex;align-items:center;justify-content:center;padding:24px}
+.ft-c3 .ft-media img{width:min(420px,88%);height:auto;object-fit:contain}
+.ft-recon{grid-column:1/-1;background:linear-gradient(100deg,#0b1730 0%,#12264a 100%);flex-direction:row;align-items:center}
+.ft-recon .ft-media{flex:0 0 auto;width:min(300px,34%);aspect-ratio:auto;padding:20px 8px 20px 24px}
+.ft-recon .ft-media img{width:100%;height:auto;object-fit:contain}
+.ft-recon .ft-body{padding:28px 32px}
+.ft-recon h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.ft-recon p{max-width:56ch;font-size:1.05rem}
+.ft .btn{border-color:rgba(240,200,121,.7);color:#f0c879}
+.ft .btn:hover{background:#f0c879;color:#1b1408}
+/* divisions */
+.divs{display:grid;gap:16px;grid-template-columns:repeat(5,1fr)}
+.dv{position:relative;border-radius:var(--r-md);overflow:hidden;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s cubic-bezier(.16,1,.3,1),border-color .2s}
+.dv:hover{transform:translateY(-3px);border-color:var(--gold)}
+.dv-cover{aspect-ratio:851/315;overflow:hidden}
+.dv-cover img{width:100%;height:100%;object-fit:cover}
+.dv-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.dv-body .row{display:flex;align-items:center;gap:10px}
+.dv-body img{width:36px;height:36px;border-radius:9px;flex:none}
+.dv h3{font-size:1.02rem;margin:0;line-height:1.25}
+.dv p{margin:0;color:var(--muted);font-size:.9rem}
+.dv .count{margin-top:auto;padding-top:6px;font-weight:700;font-size:.85rem;color:var(--gold-strong)}
+button.dv{font:inherit;text-align:left;cursor:pointer;padding:0}
+/* filters */
+.filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 22px}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;font:500 .92rem var(--font-b);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip span{font-size:.78rem;color:var(--muted);font-weight:700}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] span{color:var(--bg);opacity:.75}
+/* cards */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:18px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow);transition:border-color .2s,transform .25s cubic-bezier(.16,1,.3,1);}
+.card:hover{border-color:color-mix(in srgb,var(--gold) 70%,transparent)}
+.card[hidden]{display:none}
+.card-media{margin:-18px -18px 0;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-md) var(--r-md) 0 0;background:var(--surface2)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-head{display:flex;gap:14px;align-items:center}
+.card-head img,.mono{width:60px;height:60px;border-radius:14px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.mono{display:flex;align-items:center;justify-content:center;color:#fff;font:700 1.15rem var(--font-b);letter-spacing:.02em}
+.card h3{margin:0;font-size:1.14rem;line-height:1.25}
+.card .divline{font-size:.78rem;color:var(--muted);font-weight:500;margin-top:2px}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;padding:3px 10px 3px 8px;border-radius:999px;background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--dot-web)}
+.badge.live::before{background:var(--dot-live)}
+.badge.store::before{background:var(--dot-store)}
+.badge.soon::before{background:var(--muted)}
+.badge.bnote{background:transparent;font-weight:500;color:var(--muted)}
+.badge.bnote::before{display:none}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid color-mix(in srgb,var(--gold-strong) 55%,transparent);color:var(--gold-strong);text-decoration:none;font-size:.88rem;font-weight:700;padding:9px 14px;border-radius:999px;min-height:44px}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.status{color:var(--muted);font-size:.9rem;margin:-8px 0 18px;min-height:1.4em}
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:start}
+.about p{color:var(--muted);margin:0 0 14px;max-width:62ch}
+.about ul{margin:0 0 14px;padding-left:18px;color:var(--muted)}
+.about li{margin:4px 0}
+.contact{display:grid;gap:14px}
+.mail{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:18px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.mail:hover{border-color:var(--gold)}
+.mail span{font-size:.82rem;color:var(--muted);font-weight:500}
+.mail b{font-size:1.08rem;color:var(--gold-strong);word-break:break-all}
+/* division hero */
+.dhero{position:relative;overflow:hidden;background:#07070a;color:#f6f1e7;isolation:isolate}
+.dhero .hero-bg img{animation:none}
+.dhero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(7,7,10,.95) 0%,rgba(7,7,10,.6) 50%,rgba(7,7,10,.2) 100%)}
+.dhero .wrap{padding-top:clamp(120px,22vw,260px);padding-bottom:40px}
+.crumbs{font-size:.88rem;color:#cfc6b4;margin:0 0 14px}
+.crumbs a{color:#f0c879;text-decoration:none}
+.dtitle{display:flex;align-items:center;gap:18px}
+.dtitle img{width:clamp(64px,8vw,88px);height:auto;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.dhero h1{font-family:var(--font-d);font-weight:700;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.06;margin:0}
+.dhero .lede{color:#d9d1c1;font-size:1.08rem;margin:16px 0 18px;max-width:56ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.facts li{font-size:.85rem;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(246,241,231,.1);border:1px solid rgba(246,241,231,.18)}
+.note{color:var(--muted);font-size:.9rem;margin-top:24px}
+/* footer */
+footer{background:#0b0a08;color:#cfc6b4;margin-top:24px}
+footer .wrap{padding-top:56px;padding-bottom:36px}
+.ft-top{display:grid;grid-template-columns:1.1fr repeat(5,1fr);gap:28px}
+.ft-top img{width:120px;height:auto;margin-bottom:12px}
+.ft-top p{margin:0;font-size:.9rem;color:#a89f8d}
+footer h2 a{color:inherit;font-size:inherit}footer li span,footer li small{font-size:.9rem;color:#a89f8d}footer h2{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#f0c879;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:0 0 6px}
+footer a{color:#e7dfcf;text-decoration:none;font-size:.9rem}
+footer a:hover{color:#f0c879;text-decoration:underline}
+.legal{border-top:1px solid rgba(243,238,228,.1);margin-top:36px;padding-top:20px;font-size:.84rem;color:#a89f8d;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:1080px){.divs{grid-template-columns:repeat(3,1fr)}.ft-top{grid-template-columns:repeat(3,1fr)}.ft-top>div:first-child{grid-column:1/-1}}
+.x{}@media (max-width:860px){.about{grid-template-columns:1fr}.stats ul{grid-template-columns:repeat(2,1fr)}.stats li:nth-child(3){border-left:0;padding-left:0}}
+@media (max-width:640px){
+ .top .wrap{gap:8px;min-height:56px}.brand img{height:34px}.nav a{padding:10px 9px;font-size:.88rem}
+ .divs{grid-template-columns:repeat(2,1fr)}.divs>:last-child:nth-child(odd){grid-column:1/-1}
+ .feat{grid-template-columns:1fr}.ft-recon{flex-direction:column;align-items:stretch}.ft-recon .ft-media{width:100%;padding:24px 24px 0;display:flex;justify-content:center}.ft-recon .ft-media img{width:min(230px,66%)}.ft-recon .ft-body{padding:20px 22px 24px}
+ .ft-top{grid-template-columns:repeat(2,1fr)}
+ .hero::after{background:linear-gradient(0deg,rgba(7,7,10,.95) 0%,rgba(7,7,10,.75) 55%,rgba(7,7,10,.45) 100%)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.marquee{overflow-x:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="/"><img src="/assets/img/inc-profile.webp" width="36" height="36" alt="">BIRCO, Inc.</a>
-<nav aria-label="Divisions"><a href="/">Home</a><a href="/business/" aria-current="page">Business Tools</a><a href="/games/">Games</a><a href="/educational/">Educational</a><a href="/life/">Life</a></nav>
+<a class="brand" href="/" aria-label="BIRCO, Inc. home"><img src="/assets/img/birco-logo-gold.webp" width="360" height="245" alt="BIRCO, Inc."></a>
+<nav class="nav" aria-label="Main"><a href="/#portfolio">Portfolio</a><a href="/business/" aria-current="page">Business Tools</a><a href="/games/">Games</a><a href="/educational/">Educational</a><a href="/life/">Life</a><a href="/#about">About</a></nav>
 </div></header>
-<main class="wrap">
-<div class="hero"><img src="/assets/img/business-cover.webp" srcset="/assets/img/business-cover-600.webp 600w, /assets/img/business-cover.webp 851w" sizes="(max-width:1040px) 100vw, 1008px" width="851" height="315" alt="BIRCO Business Tools banner" fetchpriority="high"></div><div class="head"><img src="/assets/img/business-profile.webp" width="72" height="72" alt="BIRCO Business Tools logo"><h1>BIRCO Business Tools</h1></div><p class="sub">Software for construction and business owners.</p><h2 class="sec">Products</h2><div class="grid"><article class="card"><div class="tags"><span class="tag">Web app</span></div><h3>C3 IQ</h3><p>Check Georgia parcels for zoning, setbacks and site constraints before you buy or design.</p><div class="links"><a class="btn" href="https://www.c3-iq.com/" rel="noopener">Visit c3-iq.com<span class="vh"> – C3 IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Web app</span></div><h3>ProPorMit IQ</h3><p>Plan it. Portal it. Permit it.</p><div class="links"><a class="btn" href="https://app.propormit.com/" rel="noopener">Open app<span class="vh"> – ProPorMit IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Web app</span></div><h3>BidLogic IQ</h3><p>Part of the BIRCO construction suite.</p><div class="links"><a class="btn" href="https://precon-iq-production.up.railway.app/" rel="noopener">Sign in<span class="vh"> – BidLogic IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Web app</span></div><h3>PontiMax IQ</h3><p>Project management built for construction. Track the work, the people, and the progress.</p><div class="links"><a class="btn" href="https://app.pontimaxiq.com/" rel="noopener">Sign in<span class="vh"> – PontiMax IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Android</span></div><h3>PontiMax Assistant IQ</h3><p>Your business hub: money check, to-dos, projects and an AI assistant.</p><div class="links"><a class="btn" href="https://play.google.com/store/apps/details?id=com.birco.pmassistantiq" rel="noopener">Google Play<span class="vh"> – PontiMax Assistant IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Web app</span></div><h3>KeyStrata IQ</h3><p>Construction finance intelligence.</p><div class="links"><a class="btn" href="https://keystrataiq.com/" rel="noopener">Visit keystrataiq.com<span class="vh"> – KeyStrata IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Web app</span></div><h3>BircoBooks IQ</h3><p>Keep books for one or several businesses, plus separate personal books. Track invoices and bills, see combined business activity, and manage a household budget.</p><div class="links"><a class="btn" href="https://bircobooks.com/" rel="noopener">Visit bircobooks.com<span class="vh"> – BircoBooks IQ</span></a></div></article><article class="card"><div class="tags"><span class="tag">Prototype</span></div><h3>SupplyNav</h3><p>Build it. Buy it for less.</p><div class="links"><a class="btn" href="https://supplynav-prototype-production.up.railway.app/" rel="noopener">Open prototype<span class="vh"> – SupplyNav</span></a></div></article></div>
+<main id="main">
+<section class="dhero" aria-labelledby="dh"><div class="hero-bg" data-parallax><img src="/assets/img/business-cover.webp" srcset="/assets/img/business-cover-600.webp 600w, /assets/img/business-cover.webp 851w" sizes="100vw" width="851" height="315" alt="" fetchpriority="high"></div><div class="wrap"><p class="crumbs"><a href="/">BIRCO, Inc.</a> › Business Tools</p><div class="dtitle"><img src="/assets/img/business-profile.webp" width="192" height="192" alt="BIRCO Business Tools logo"><h1 id="dh">BIRCO Business Tools</h1></div><p class="lede">Software for construction and business owners.</p><ul class="facts"><li>8 products</li><li>4 on Google Play</li><li>1 on the App Store</li></ul></div></section><section class="block" aria-labelledby="pr-h"><div class="wrap"><div class="sec-head"><div><p class="kicker">Products</p><h2 id="pr-h">Business Tools portfolio</h2></div><a class="btn" href="/#portfolio">See all 26 BIRCO products</a></div><div class="grid"><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/c3.webp" width="60" height="60" alt="C3 IQ icon" loading="lazy" decoding="async"><div><h3>C3 IQ</h3></div></div><div class="badges"><span class="badge live">Live</span><span class="badge store">On Google Play</span></div><p>Check Georgia parcels for zoning, setbacks and site constraints before you buy or design.</p><div class="links"><a class="btn" href="https://www.c3-iq.com/" rel="noopener">Visit site<span class="vh"> for C3 IQ</span></a><a class="btn" href="https://play.google.com/store/apps/details?id=com.bircoinc.c3iq" rel="noopener">Google Play<span class="vh"> for C3 IQ</span></a></div></article><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/propormit.webp" width="60" height="60" alt="ProPorMit IQ icon" loading="lazy" decoding="async"><div><h3>ProPorMit IQ</h3></div></div><div class="badges"><span class="badge">Web</span></div><p>Plan it. Portal it. Permit it.</p><div class="links"><a class="btn" href="https://app.propormit.com/" rel="noopener">Open app<span class="vh"> for ProPorMit IQ</span></a></div></article><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/bidlogic.webp" width="60" height="60" alt="BidLogic IQ icon" loading="lazy" decoding="async"><div><h3>BidLogic IQ</h3></div></div><div class="badges"><span class="badge">Web</span></div><p>Part of the BIRCO construction suite.</p><div class="links"><a class="btn" href="https://precon-iq-production.up.railway.app/" rel="noopener">Sign in<span class="vh"> for BidLogic IQ</span></a></div></article><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/pontimax.webp" width="60" height="60" alt="PontiMax IQ icon" loading="lazy" decoding="async"><div><h3>PontiMax IQ</h3></div></div><div class="badges"><span class="badge store">On Google Play</span><span class="badge store">On App Store</span><span class="badge">Web</span></div><p>Construction project management for GCs with an AI PM assistant.</p><div class="links"><a class="btn" href="https://app.pontimaxiq.com/" rel="noopener">Sign in<span class="vh"> for PontiMax IQ</span></a><a class="btn" href="https://apps.apple.com/us/app/pontimax-iq/id6842493300" rel="noopener">App Store<span class="vh"> for PontiMax IQ</span></a><a class="btn" href="https://play.google.com/store/apps/details?id=com.birco.pontimaxiq" rel="noopener">Google Play<span class="vh"> for PontiMax IQ</span></a></div></article><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/pmassistant.webp" width="60" height="60" alt="PontiMax Assistant IQ icon" loading="lazy" decoding="async"><div><h3>PontiMax Assistant IQ</h3></div></div><div class="badges"><span class="badge store">On Google Play</span></div><p>Your business hub: money check, to-dos, projects and an AI assistant.</p><div class="links"><a class="btn" href="https://play.google.com/store/apps/details?id=com.birco.pmassistantiq" rel="noopener">Google Play<span class="vh"> for PontiMax Assistant IQ</span></a></div></article><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/keystrata.webp" width="60" height="60" alt="KeyStrata IQ icon" loading="lazy" decoding="async"><div><h3>KeyStrata IQ</h3></div></div><div class="badges"><span class="badge live">Live</span></div><p>Construction finance intelligence.</p><div class="links"><a class="btn" href="https://keystrataiq.com/" rel="noopener">Visit site<span class="vh"> for KeyStrata IQ</span></a></div></article><article class="card" data-divs="business"><div class="card-head"><img src="/assets/icons/bircobooks.webp" width="60" height="60" alt="BircoBooks IQ icon" loading="lazy" decoding="async"><div><h3>BircoBooks IQ</h3></div></div><div class="badges"><span class="badge live">Live</span><span class="badge store">On Google Play</span></div><p>Keep books for one or several businesses, plus separate personal books. Track invoices and bills, see combined business activity, and manage a household budget.</p><div class="links"><a class="btn" href="https://bircobooks.com/" rel="noopener">Visit site<span class="vh"> for BircoBooks IQ</span></a><a class="btn" href="https://play.google.com/store/apps/details?id=com.bircoinc.bircobooksiq" rel="noopener">Google Play<span class="vh"> for BircoBooks IQ</span></a></div></article><article class="card" data-divs="business life"><div class="card-head"><img src="/assets/icons/supplynav.webp" width="60" height="60" alt="SupplyNav icon" loading="lazy" decoding="async"><div><h3>SupplyNav</h3></div></div><div class="badges"><span class="badge soon">Coming soon</span></div><p>Build it. Buy it for less.</p><div class="links"><a class="btn" href="https://supplynav-prototype-production.up.railway.app/" rel="noopener">Preview site<span class="vh"> for SupplyNav</span></a></div></article></div></div></section><section class="tight" aria-labelledby="od-h" style="background:var(--surface2)"><div class="wrap"><div class="sec-head"><div><p class="kicker">More from BIRCO</p><h2 id="od-h">Other divisions</h2></div></div><div class="divs" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"><a class="dv" href="/games/"><div class="dv-cover"><img src="/assets/img/games-cover-600.webp" width="600" height="222" alt="" loading="lazy" decoding="async"></div><div class="dv-body"><div class="row"><img src="/assets/img/games-profile.webp" width="36" height="36" alt=""><h3>BIRCO Games</h3></div><p>Games to play in the browser, on Google Play and on the App Store.</p><span class="count">12 products →</span></div></a><a class="dv" href="/educational/"><div class="dv-cover"><img src="/assets/img/education-cover-600.webp" width="600" height="222" alt="" loading="lazy" decoding="async"></div><div class="dv-body"><div class="row"><img src="/assets/img/education-profile.webp" width="36" height="36" alt=""><h3>BIRCO Educational</h3></div><p>Learning games for Bible verses, math, and every age from PreK to College.</p><span class="count">3 products →</span></div></a><a class="dv" href="/life/"><div class="dv-cover"><img src="/assets/img/life-cover-600.webp" width="600" height="222" alt="" loading="lazy" decoding="async"></div><div class="dv-body"><div class="row"><img src="/assets/img/life-profile.webp" width="36" height="36" alt=""><h3>BIRCO Life</h3></div><p>Apps for everyday life: shopping, family, car parts and budgets.</p><span class="count">5 products →</span></div></a></div></div></section>
 </main>
 <footer><div class="wrap">
-<nav aria-label="Footer"><a href="/">Home</a><a href="/business/" aria-current="page">Business Tools</a><a href="/games/">Games</a><a href="/educational/">Educational</a><a href="/life/">Life</a></nav>
-<p>© BIRCO, Inc. Products marked “Coming soon” are not yet available.</p>
+<div class="ft-top"><div><img src="/assets/img/birco-logo-gold.webp" width="360" height="245" alt="BIRCO, Inc." loading="lazy"><p>Tools and games that help people build and learn.</p></div><div><h2><a href="/business/">Business Tools</a></h2><ul><li><a href="https://www.c3-iq.com/" rel="noopener">C3 IQ</a></li><li><a href="https://app.propormit.com/" rel="noopener">ProPorMit IQ</a></li><li><a href="https://precon-iq-production.up.railway.app/" rel="noopener">BidLogic IQ</a></li><li><a href="https://app.pontimaxiq.com/" rel="noopener">PontiMax IQ</a></li><li><a href="https://play.google.com/store/apps/details?id=com.birco.pmassistantiq" rel="noopener">PontiMax Assistant IQ</a></li><li><a href="https://keystrataiq.com/" rel="noopener">KeyStrata IQ</a></li><li><a href="https://bircobooks.com/" rel="noopener">BircoBooks IQ</a></li><li><a href="https://supplynav-prototype-production.up.railway.app/" rel="noopener">SupplyNav</a> <span>(coming soon)</span></li></ul></div><div><h2><a href="/games/">Games</a></h2><ul><li><a href="https://play.google.com/store/apps/details?id=com.birco.swordofthespirit" rel="noopener">Sword of the Spirit Kids</a></li><li><a href="https://apps.apple.com/us/app/robo-recess-math-adventure/id6842779955" rel="noopener">Robo Recess</a></li><li><a href="https://gameucate.app/" rel="noopener">Gameucate IQ</a></li><li><a href="https://recon-the-raccoon.com/recon-3-6/" rel="noopener">Recon Jr.</a></li><li><a href="https://recon-the-raccoon.com/recon-7-9/" rel="noopener">Recon Forest Trail</a></li><li><a href="https://recon-the-raccoon.com/recon-10-12/" rel="noopener">Recon Expedition</a></li><li><a href="https://recon-the-raccoon.com/recon-ruins/" rel="noopener">Recon Jungle Ruins</a></li><li><a href="https://play.google.com/store/apps/details?id=com.birco.smashyard" rel="noopener">Smash Yard</a></li><li><a href="https://play.google.com/store/apps/details?id=com.birco.knockoutzoo" rel="noopener">Knockout Zoo</a></li><li><a href="https://cross-country-chaos.pages.dev/" rel="noopener">Cross Country Chaos</a></li><li><a href="https://play.google.com/store/apps/details?id=com.birco.cashdiamond" rel="noopener">Cash Diamond</a></li><li><a href="https://play.google.com/store/apps/details?id=com.birco.arcade.drive" rel="noopener">Blast Buggies</a></li></ul></div><div><h2><a href="/educational/">Educational</a></h2><ul><li><a href="https://play.google.com/store/apps/details?id=com.birco.swordofthespirit" rel="noopener">Sword of the Spirit Kids</a></li><li><a href="https://apps.apple.com/us/app/robo-recess-math-adventure/id6842779955" rel="noopener">Robo Recess</a></li><li><a href="https://gameucate.app/" rel="noopener">Gameucate IQ</a></li></ul></div><div><h2><a href="/life/">Life</a></h2><ul><li><a href="https://supplynav-prototype-production.up.railway.app/" rel="noopener">SupplyNav</a> <span>(coming soon)</span></li><li><a href="https://apps.apple.com/us/app/shopnav/id6821639576" rel="noopener">ShopNav</a></li><li><a href="https://fampilio.com/" rel="noopener">Fampilio</a></li><li><a href="https://garagenav.com/" rel="noopener">GarageNav</a> <span>(coming soon)</span></li><li><a href="https://steward-one-production.up.railway.app/" rel="noopener">StewardOne</a></li></ul></div><div><h2>BIRCO Inc</h2><ul><li><a href="https://perceptifx.com/" rel="noopener">Perceptifx</a></li><li><span>ModelForge (coming soon)</span></li><li><a href="/#about">About</a></li><li><a href="mailto:support@bircoinc.com">support@bircoinc.com</a></li></ul></div></div>
+<div class="legal"><span>© 2026 BIRCO, Inc.</span><span>Products marked “Coming soon” are not yet available.</span></div>
 </div></footer>
+<script>(()=>{const m=matchMedia('(prefers-reduced-motion: reduce)');const b=document.querySelector('[data-parallax]');if(!b||m.matches)return;let t=0;addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{const y=Math.min(scrollY,900);b.style.transform='translate3d(0,'+(y*0.3)+'px,0)';t=0})},{passive:true})})();</script>
 </body>
 </html>
