@@ -10,3 +10,6 @@ Root GitHub Pages site for edgarbirlew-source. Holds `app-ads.txt` for BIRCO gam
 ## Deployment & Railway
 - Host: NOT Railway. GitHub Pages root site (static files from main). No build, start or env vars.
 - AI agents: after pushing, check deploy status via the host's CLI/API or GitHub commit checks; never invent deployment settings not listed here.
+
+## Store submissions (Edgar 2026-12-27)
+There is already an App Store Submissions head. Do not submit to any store yourself. When your app is ready, write "READY FOR STORE SUBMISSION" at the top of your STATUS.md. The submissions head takes over from there.
