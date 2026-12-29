@@ -1,0 +1,34 @@
+{
+ "total": 22.5,
+ "inserts": [
+  {
+   "at": 0.0,
+   "duration": 2.5,
+   "from": 2.3,
+   "clip": null
+  },
+  {
+   "at": 8.1,
+   "duration": 2.0,
+   "from": 2.4,
+   "clip": null
+  },
+  {
+   "at": 14.5,
+   "duration": 2.5,
+   "from": 2.2,
+   "clip": null
+  }
+ ],
+ "cuts": [
+  0.0,
+  2.5,
+  4.1,
+  6.1,
+  8.1,
+  10.1,
+  11.9,
+  14.5,
+  17.0
+ ]
+}
