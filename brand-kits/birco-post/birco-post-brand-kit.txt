@@ -1,0 +1,35 @@
+Birco Post brand kit (checked 2027-01-02 from bircopost.com and the app's own code)
+
+NAME: Birco Post (two words, capital B and P). Made by BIRCO, Inc., Canton, Georgia.
+TAGLINE (live site headline): "Your marketing, in one place."
+WEBSITE: https://bircopost.com  | Sign up: https://bircopost.com/signup  | How it works: https://bircopost.com/tutorial
+
+LOGO
+- Wordmark: birco-post-logo-wordmark.png (paper-plane mark + "Birco Post"; "Birco" navy, "Post" orange). Used on bircopost.com on a white rounded box over the navy header.
+- App icon: birco-post-app-icon.png (512) and birco-post-app-icon-1024.png (orange paper plane with navy orbit ring, white background).
+- Do not redraw, recolor, stretch or add effects to the logo.
+
+COLORS
+- Logo orange: #E25216 (app button orange #E8590C; dark mode #FF7A2E)
+- Logo navy: #102039 (site header / theme color #0F2437; app rail #0F2238)
+- Light background: #E9EDF2; white cards #FFFFFF; text ink #0F1D2E; muted text #566579
+- Status colors in the app: green #1D7A4C (approve), amber #A86A10 (warning), red #C42B2B (blocked)
+
+FONTS (Google Fonts, as the app loads them)
+- Headings: Barlow Condensed (600)
+- Body: IBM Plex Sans (400/500/600)
+- Numbers / code: IBM Plex Mono
+
+SPOKESPERSON
+- Samantha (AI-generated spokesperson, not a real person). Photo: birco-post-samantha-spokesperson-photo.jpg (cover of the 97s ad). Say "AI spokesperson" if asked; never present her as a real customer.
+
+EXISTING ADS (thumbnails in this kit)
+- 30s "In control" - hook "Afraid AI will post something you never said?"
+- 30s "One place" - hook "Doing your own marketing?" (paused; replaced by the Samantha ad)
+- 60s "A week of marketing"
+- 97s Samantha spokesperson ad
+App screens in the ads and in this kit are real Birco Post screens from a DEMO account ("Maple Street Bakery", "Maria Lopez" are made up). Keep the "demo account" label when these screens appear in public posts.
+
+VOICE
+- Plain, calm, small-business owner to owner. Lead with control: nothing posts until you approve it; captions come only from your saved facts.
+- Never promise results, follower counts, sales or "set it and forget it".
